@@ -6,6 +6,7 @@ private:
 public:
 	resourcebox();
 	resourcebox(int capacity);
+	~resourcebox();
 	void set(int index, int value);
 	int get(int index);
 };

@@ -16,3 +16,7 @@ int resourcebox::get(int index)
 {
 	data[index];
 }
+resourcebox::~resourcebox()
+{
+	delete[]data;
+}
