@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="ResourceBox/ResourceBox.vcxproj" />
+  <Project Path="ResourceBox/ResourceBox.vcxproj" Id="60d2916b-f731-4c97-a0b3-809d65f361ca" />
 </Solution>
