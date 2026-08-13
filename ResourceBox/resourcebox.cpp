@@ -42,3 +42,17 @@ resourcebox& resourcebox:: operator=(resourcebox& other)
 	}
 	return *this;
 }
+resourcebox::resourcebox(resourcebox&& other) {
+	size = other.size;
+	data = other.data;
+	other.data = nullptr;
+}
+resourcebox& resourcebox::operator=(resourcebox&& other) {
+        if (this != &other) {
+            delete[] data;
+            data = other.data;
+            other.data = nullptr; 
+        }
+
+        return *this;
+    }
